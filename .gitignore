@@ -1,0 +1,52 @@
+# Datasets: MedMNIST downloads these on first use (see medfl/data.py), so they
+# are reproducible rather than redistributed.  ~23 MB.
+data/
+
+# Environments and caches
+.venv/
+node_modules/
+__pycache__/
+*.py[cod]
+
+# LaTeX build products.  The PDFs themselves are committed: they are the
+# deliverable, and a reader should not need a TeX installation to see the paper.
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.synctex.gz
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.bbl
+paper/*.blg
+paper/*.toc
+paper/springer_submission/*.aux
+paper/springer_submission/*.log
+paper/springer_submission/*.out
+paper/springer_submission/*.synctex.gz
+
+# Build product of experiments/make_springer_package.py.  The folder is
+# committed so the submission set is browsable; the archive is regenerated.
+paper/springer_submission.zip
+
+# Superseded run archives, kept locally as history.  RESUME.md section 5 is
+# explicit that these must never be mixed into the analysis: results_r20/ holds
+# 20-round runs from before convergence was fixed, and results/ is a
+# byte-identical copy of results_cpu_baseline/.
+results_r20/
+results/
+
+# Stray working folders
+New paper/
+New folder/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Revision 1 results root (large; archived separately)
+results_r1/_verify/
+paper/build.txt
+results_r1/summary.csv
+results_r1/trust_separation.csv

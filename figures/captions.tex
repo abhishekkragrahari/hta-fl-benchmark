@@ -1,0 +1,44 @@
+%% figures/curve_balacc.pdf
+\caption{Balanced accuracy against communication round on DermaMNIST with ten hospitals, Dirichlet $\alpha=0.5$ and 20\% of hospitals running the label-flipping attack. Shaded bands give one standard deviation over seeds.}
+\label{fig:curve_balacc}
+
+%% figures/curve_f1.pdf
+\caption{Macro $F_1$ against communication round under the same setting as Fig.~\ref{fig:curve_balacc}. Macro $F_1$ weights every diagnosis equally, so a collapse onto the dominant class is visible here even when overall accuracy is unchanged.}
+\label{fig:curve_f1}
+
+%% figures/curve_clean.pdf
+\caption{Balanced accuracy against communication round with no adversary present. This is the price each robust rule charges for its protection: a rule that sits below FedAvg here is discarding useful honest updates.}
+\label{fig:curve_clean}
+
+%% figures/ratio_balacc.pdf
+\caption{Balanced accuracy as the share of malicious hospitals grows, under the label-flipping attack. The 0\% point is the attack-free run, so the slope of each curve is the cost that adversary fraction imposes on that rule.}
+\label{fig:ratio_balacc}
+
+%% figures/ratio_asr.pdf
+\caption{Attack success rate against the share of malicious hospitals. Lower is better; a rule whose curve rises steeply offers protection only in the regime where few hospitals are compromised.}
+\label{fig:ratio_asr}
+
+%% figures/ratio_detection.pdf
+\caption{Fraction of malicious hospitals identified per round, averaged over training, for the rules that name individual hospitals. The false-positive rate accompanying these detections is reported in Table~\ref{tab:detection}.}
+\label{fig:ratio_detection}
+
+%% figures/heterogeneity.pdf
+\caption{Balanced accuracy across heterogeneity regimes, from an identical case mix at every hospital (IID) to a severely skewed one ($\alpha=0.1$) and a quantity-skewed split: (a) with no adversary, which isolates heterogeneity; (b) with two of ten hospitals flipping labels.}
+\label{fig:heterogeneity}
+
+%% figures/trust_separation.pdf
+\caption{Reputation assigned by the proposed rule to honest and to malicious hospitals over training, under label flipping with 20\% adversaries. Separation between the two bands is what the rule depends on; where the bands overlap, exclusion cannot be both complete and free of false positives.}
+\label{fig:trust_separation}
+
+%% figures/per_hospital.pdf
+\caption{Accuracy of the final global model on each hospital's own case mix, under label flipping with 20\% adversaries. A federation is only useful to a hospital that is served by the shared model, so the worst bar matters more than the mean.}
+\label{fig:per_hospital}
+
+%% figures/cost.pdf
+\caption{Mean wall-clock time per communication round for each aggregation rule, on the ten-hospital DermaMNIST federation. All rules transmit the same number of parameters per round, so the difference is server-side computation alone.}
+\label{fig:cost}
+
+%% figures/ablation.pdf
+\caption{Contribution of each trust signal, measured by removing it. Both a data-level attack (label flipping) and an update-level one (scaling) are shown, because a signal that is idle against one is decisive against the other.}
+\label{fig:ablation}
+

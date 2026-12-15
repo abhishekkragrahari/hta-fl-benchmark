@@ -1,0 +1,31 @@
+\begin{tabular}{lc}
+\toprule
+Setting & Value \\
+\midrule
+Hospitals $H$ & 10 \\
+Participation per round & 100\% \\
+Communication rounds $T$ & 60 \\
+Local epochs $E$ & 2 \\
+Batch size & 32 \\
+Learning rate & 0.01 \\
+Momentum & 0.9 \\
+Weight decay & 0.0001 \\
+LR schedule (cosine, final frac.) & 0.05 \\
+Server learning rate $\eta_s$ & 1 \\
+Server momentum (FedAvgM) & 0 \\
+Class-weighted local loss & False \\
+Input standardisation & True \\
+Augmentation (train view only) & True \\
+Trimmed-mean trim ratio & 20\% \\
+Reference cohort $|D_{\mathrm{root}}|$ & 512 \\
+FedProx $\mu$ & 0.01 \\
+Trust exponents $a, b, c$ & 1, 1, 1 \\
+Reputation EMA $\beta$ & 0.7 \\
+Consistency penalty $\gamma$ & 1 \\
+MAD multiplier $\lambda$ & 1.5 \\
+Relative floor $\kappa$ & 0.8 \\
+Absolute floor $T_{\min}$ & 0.15 \\
+Warm-up rounds $t_0$ & 1 \\
+Seeds & 1, 2, 3, 4, 5 \\
+\bottomrule
+\end{tabular}
